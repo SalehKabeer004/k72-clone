@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: font-1;
+  src: url(../public/Fonts/Lausanne-300.woff2);
+}
+
+@font-face {
+  font-family: font-2;
+  src: url(../public/Fonts/Lausanne-500.woff2);
+}
+
+.moveX{
+  transition: all ease 0.3s;
+  animation: marquee 10s linear infinite;
+  cursor: pointer;
+}
+
+.marquee {
+  opacity: 0;
+  transition: all ease 0.3s;
+}
+
+.link:hover .marquee {
+  opacity: 1;
+}
+
+
+.fullScreenNavLinkParent:hover .fullScreenNavLink {
+  border: none;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}

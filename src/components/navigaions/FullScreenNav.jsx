@@ -96,13 +96,13 @@ const FullScreenNav = () => {
                         <Link onClick={() => setNavOpen(false)} to='/' className='absolute marquee bg-[#D3FD50] text-white flex gap-3 top-0 left-0' >
                             <div className=' moveX flex items-center gap-3' >
                                 <h1 className='font-[font-2] text-[8vw] text-[#111] leading-[8vw] pt-[1vw]  uppercase whitespace-nowrap' >see everything</h1>
-                                <img className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/src/assets/projectImages/cheez.png" alt="" />
+                                <img className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/assets/projectImages/cheez.png" alt="" />
                                 <h1 className='font-[font-2] text-[8vw] text-[#111] leading-[8vw] pt-[1vw]  uppercase whitespace-nowrap' >see everything</h1>
                                 <video autoPlay loop muted className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/home-video.mp4" alt="" />
                             </div>
                             <div className=' moveX flex items-center gap-3' >
                                 <h1 className='font-[font-2] text-[8vw] text-[#111] leading-[8vw] pt-[1vw]  uppercase whitespace-nowrap' >see everything</h1>
-                                <img className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/src/assets/projectImages/cheez.png" alt="" />
+                                <img className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/assets/projectImages/cheez.png" alt="" />
                                 <h1 className='font-[font-2] text-[8vw] text-[#111] leading-[8vw] pt-[1vw]  uppercase whitespace-nowrap' >see everything</h1>
                                 <video autoPlay loop muted className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/home-video.mp4" alt="" />
                             </div>
@@ -115,13 +115,13 @@ const FullScreenNav = () => {
                                 <h1 className='font-[font-2] text-[8vw] text-[#111] leading-[8vw] pt-[1vw]  uppercase whitespace-nowrap' >see everything</h1>
                                 <video autoPlay loop muted className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/home-video.mp4" alt="" />
                                 <h1 className='font-[font-2] text-[8vw] text-[#111] leading-[8vw] pt-[1vw]  uppercase whitespace-nowrap' >see everything</h1>
-                                <img className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/src/assets/projectImages/glass.png" alt="" />
+                                <img className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/assets/projectImages/glass.png" alt="" />
                             </div>
                             <div className=' moveX flex items-center gap-3' >
                                 <h1 className='font-[font-2] text-[8vw] text-[#111] leading-[8vw] pt-[1vw]  uppercase whitespace-nowrap' >see everything</h1>
                                 <video autoPlay loop muted className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/home-video.mp4" alt="" />
                                 <h1 className='font-[font-2] text-[8vw] text-[#111] leading-[8vw] pt-[1vw]  uppercase whitespace-nowrap' >see everything</h1>
-                                <img className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/src/assets/projectImages/glass.png" alt="" />
+                                <img className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/assets/projectImages/glass.png" alt="" />
                             </div>
                         </Link>
                     </div>
@@ -132,13 +132,13 @@ const FullScreenNav = () => {
                                 <h1 className='font-[font-2] text-[8vw] text-[#111] leading-[8vw] pt-[1vw]  uppercase whitespace-nowrap' >see everything</h1>
                                 <video autoPlay loop muted className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/home-video.mp4" alt="" />
                                 <h1 className='font-[font-2] text-[8vw] text-[#111] leading-[8vw] pt-[1vw]  uppercase whitespace-nowrap' >see everything</h1>
-                                <img className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/src/assets/projectImages/cheez.png" alt="" />
+                                <img className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/assets/projectImages/cheez.png" alt="" />
                             </div>
                             <div className=' moveX flex items-center gap-3' >
                                 <h1 className='font-[font-2] text-[8vw] text-[#111] leading-[8vw] pt-[1vw]  uppercase whitespace-nowrap' >see everything</h1>
                                 <video autoPlay loop muted className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/home-video.mp4" alt="" />
                                 <h1 className='font-[font-2] text-[8vw] text-[#111] leading-[8vw] pt-[1vw]  uppercase whitespace-nowrap' >see everything</h1>
-                                <img className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/src/assets/projectImages/cheez.png" alt="" />
+                                <img className='w-[15vw] h-[6.5vw] shrink-0 object-cover rounded-full ' src="/assets/projectImages/cheez.png" alt="" />
                             </div>
                         </Link>
                     </div>

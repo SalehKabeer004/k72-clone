@@ -12,35 +12,35 @@ const Projects = () => {
 
   const projectsList = [
     {
-      img: '/src/assets/projectImages/bag.png',
+      img: '/assets/projectImages/bag.png',
       link: '#'
     },
     {
-      img: '/src/assets/projectImages/biker.png',
+      img: '/assets/projectImages/biker.png',
       link: '#'
     },
     {
-      img: '/src/assets/projectImages/cheez.png',
+      img: '/assets/projectImages/cheez.png',
       link: '#'
     },
     {
-      img: '/src/assets/projectImages/derink.png',
+      img: '/assets/projectImages/derink.png',
       link: '#'
     },
     {
-      img: '/src/assets/projectImages/glass.png',
+      img: '/assets/projectImages/glass.png',
       link: '#'
     },
     {
-      img: '/src/assets/projectImages/shirts.png',
+      img: '/assets/projectImages/shirts.png',
       link: '#'
     },
     {
-      img: '/src/assets/projectImages/bag.png',
+      img: '/assets/projectImages/bag.png',
       link: '#'
     },
     {
-      img: '/src/assets/projectImages/biker.png',
+      img: '/assets/projectImages/biker.png',
       link: '#'
     },
   ]

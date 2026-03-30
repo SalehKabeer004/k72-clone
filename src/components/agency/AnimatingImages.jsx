@@ -1,55 +1,3 @@
-// import { useGSAP } from '@gsap/react'
-// import gsap from 'gsap'
-// import ScrollTrigger from 'gsap/ScrollTrigger'
-// import React, { useRef } from 'react'
-
-// const AnimatingImages = () => {
-
-//     const imgArray = [
-//         '/src/assets/agencyImages/carl.png',
-//         '/src/assets/agencyImages/joel.png',
-//         '/src/assets/agencyImages/mechili.png',
-//         '/src/assets/agencyImages/mel.png',
-//         '/src/assets/agencyImages/oliver.png'
-//     ]
-
-//     const imageDivRef = useRef(null)
-//     const imgRef = useRef(null)
-//     gsap.registerPlugin(ScrollTrigger)
-
-//     useGSAP(function () {
-//         gsap.to(imageDivRef.current, {
-//             scrollTrigger: {
-//                 trigger: imageDivRef.current,
-//                 markers: true,
-//                 start: 'top 20%',
-//                 end: 'top -90%',    
-//                 scrub: 1,
-//                 pin: true,
-//                 pinSpacing: true,
-//                 pinReparent: true,
-//                 pinType: 'transform',
-//                 anticipatePin: 1,
-//                 invalidateOnRefresh: true,
-//                 onUpdate: function (elem) {
-//                     let imgIndex = Math.floor(elem.progress * imgArray.length)
-//                     if (imgIndex < 0) imgIndex = 0
-//                     if (imgIndex >= imgArray.length) imgIndex = imgArray.length - 1
-//                     imgRef.current.src = imgArray[imgIndex]
-//                     console.log(imgIndex)
-//                 }
-//             }
-//         })
-//     })
-//     return (
-//         <div ref={imageDivRef} className='absolute top-40 left-[30vw] h-[20vw] w-[15vw] min-h-[200px] min-w-[140px]' >
-//             <img ref={imgRef} className='rounded-3xl h-full w-full object-cover' src="/src/assets/agencyImages/carl.png" alt="" />
-//         </div>
-//     )
-// }
-
-// export default AnimatingImages
-
 import { useGSAP } from '@gsap/react'
 import gsap from 'gsap'
 import ScrollTrigger from 'gsap/ScrollTrigger'
@@ -57,11 +5,11 @@ import React, { useRef } from 'react'
 
 const AnimatingImages = () => {
     const imgArray = [
-        '/src/assets/agencyImages/carl.png',
-        '/src/assets/agencyImages/joel.png',
-        '/src/assets/agencyImages/mechili.png',
-        '/src/assets/agencyImages/mel.png',
-        '/src/assets/agencyImages/oliver.png'
+        '/assets/agencyImages/carl.png',
+        '/assets/agencyImages/joel.png',
+        '/assets/agencyImages/mechili.png',
+        '/assets/agencyImages/mel.png',
+        '/assets/agencyImages/oliver.png'
     ]
 
     const triggerRef = useRef(null)

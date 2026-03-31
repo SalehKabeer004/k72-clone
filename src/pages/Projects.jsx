@@ -47,38 +47,29 @@ const Projects = () => {
 
   const container = useRef(null); // Ref for the parent container
 
+
   useGSAP(() => {
-    const rows = gsap.utils.toArray('.project-row');
+  const rows = gsap.utils.toArray('.project-row');
 
-    rows.forEach((row) => {
-      ScrollTrigger.create({
-        trigger: row,
-        start: "top 80%",
-        end: "top 20%",
-
-        // onToggle fires whenever you enter or leave the start/end zone
-        onToggle: (self) => {
-          if (self.isActive) {
-            // If this row is in the zone, expand it
-            gsap.to(row, {
-              height: '400px',
-              duration: 1,
-              ease: "power2.out"
-            });
-          } else {
-            // If it leaves the zone, shrink it
-            gsap.to(row, {
-              height: '200px',
-              duration: 1,
-              ease: "power2.out"
-            });
-          }
-        },
-        markers: false // You will see the markers are still close, but 
-        // they will only trigger one at a time as they hit the 70% mark.
-      });
-    });
-  }, { scope: container });
+  rows.forEach((row) => {
+    gsap.fromTo(row, 
+      { height: '80px' }, 
+      {
+        height: '400px',    
+        ease: "none",       
+        scrollTrigger: {
+          trigger: row,
+          start: "top 100%", 
+          end: "top 30%",   
+          scrub: 2,         
+          markers: false,
+          invalidateOnRefresh: true, 
+          onComplete: () => ScrollTrigger.refresh(),
+        }
+      }
+    );
+  });
+}, { scope: container });
 
   return (
     <div ref={container}>
@@ -94,7 +85,7 @@ const Projects = () => {
 
       <div className='projects-grid grid md:grid-cols-2 p-2 gap-3'>
         {projectsList.map((project, index) => (
-          <div key={index} className='project-row flex md:flex-row flex-col gap-2 mt-2 h-[400px] overflow-hidden'>
+          <div key={index} className='project-row flex md:flex-row flex-col gap-2 mt-2 h-[80px] overflow-hidden'>
             <ProjectCard props={project} />
           </div>
         ))}

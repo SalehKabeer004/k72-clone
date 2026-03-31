@@ -47,14 +47,18 @@
   justify-content: center;
   align-items: center;
   height: 100vh;
-  background-color: #f3f3f3;
+  background-color: #111;
+}
+.loader-container h2 {
+  color: #fff;
+  font-size: large;
 }
 
 .spinner {
   width: 50px;
   height: 50px;
-  border: 5px solid #ccc;
-  border-top-color: #3498db;
+  border: 5px solid #fff;
+  border-top-color: #D3FD50;
   border-radius: 50%;
   animation: spin 1s linear infinite;
 }

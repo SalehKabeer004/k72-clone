@@ -1,16 +1,47 @@
-# React + Vite
+K72 Agency Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A high-performance, visually immersive frontend clone of the K72 Creative Agency website. This project was built to master modern "Creative Development" techniques, focusing on complex animations, responsive layouts, and smooth user experiences using the React ecosystem.
 
-Currently, two official plugins are available:
+🚀 Purpose
+The primary goal of this project was to sharpen frontend engineering skills, specifically:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Motion Design: Implementing industry-standard animations using GSAP.
 
-## React Compiler
+Component Architecture: Building a scalable and maintainable UI in React.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Precision Styling: Replicating high-fidelity designs with pixel-perfect accuracy using Tailwind CSS.
 
-## Expanding the ESLint configuration
+🛠️ Tech Stack
+React.js - UI Library
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Vite - Build Tool (for ultra-fast development)
+
+GSAP (GreenSock Animation Platform) - For timeline-based sequencing and ScrollTrigger effects.
+
+Tailwind CSS - For utility-first styling and responsive design.
+
+✨ Key Features
+Scroll-Triggered Animations: Elements reveal and transform dynamically as the user navigates the page.
+
+Kinetic Typography: Sophisticated text animations that mirror the premium feel of the original site.
+
+Interactive UI Components: Custom-built navigation, hover states, and project grids.
+
+Fully Responsive: Optimized for a seamless experience across mobile, tablet, and desktop screens.
+
+📸 Preview
+https://k72-clone-one.vercel.app/
+
+🧠 What I Learned
+Through this project, I deepened my understanding of the GSAP ScrollTrigger lifecycle, specifically managing markers, scrub values, and pin properties within the React useEffect hook. I also focused on optimizing CSS transitions to ensure the site remains lightweight and fast-loading.
+
+Developed by Saleh Kabeer
+
+⚖️ Disclaimer & Attribution
+This project was developed strictly for educational and portfolio purposes as a study in frontend engineering and motion design.
+
+Inspiration: The design and concept are inspired by the award-winning work of K72 Agency. This is a non-commercial clone intended to demonstrate technical proficiency in GSAP and React.
+
+Copyright: All brand assets, logos, and original design rights belong to K72 and their respective creators. No copyright infringement is intended.
+
+Usage: This code is not for commercial use or redistribution. It serves as a personal "Creative Development" challenge to replicate complex UI/UX patterns through code.

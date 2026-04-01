@@ -12,40 +12,41 @@ const App = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-  const handleLoad = () => setLoading(false);
+    const handleLoad = () => setLoading(false);
 
-  window.addEventListener('load', handleLoad);
+    // 1. Check if the page is already fully loaded
+    if (document.readyState === 'complete') {
+      setLoading(false);
+    } else {
+      // 2. Otherwise, listen for the load event
+      window.addEventListener('load', handleLoad);
+    }
 
-  const safetyTimer = setTimeout(() => {
-    setLoading(false);
-  }, 8000);
+    // Clean up the listener
+    return () => window.removeEventListener('load', handleLoad);
+  }, []);
 
-  return () => {
-    window.removeEventListener('load', handleLoad);
-    clearTimeout(safetyTimer);
-  };
-}, []);
 
-  return (
-    <>
-      {loading ? (
-        <div className="loader-container">
-          <div className="spinner"></div>
-          <h2>Loading...</h2>
-        </div>
-      ) : (
-        <div className='app'>
-          <FullScreenNav />
-          <NavBar />
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/agency" element={<Agency />} />
-            <Route path="/projects" element={<Projects />} />
-          </Routes>
-        </div>
-      )}
-    </>
-  )
+return (
+  <>
+    {loading ? (
+      <div className="loader-container">
+        <div className="spinner"></div>
+        <h2>Loading...</h2>
+      </div>
+    ) : (
+      <div className='app'>
+        <FullScreenNav />
+        <NavBar />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/agency" element={<Agency />} />
+          <Route path="/projects" element={<Projects />} />
+        </Routes>
+      </div>
+    )}
+  </>
+)
 }
 
 export default App;
